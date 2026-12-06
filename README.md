@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 👋 Hi, I’m Eric!<br>- 🏦**Financial Relationship Specialist** with a background in CS and Econ.<br>- 🎮 Learning about **Front-End** and **Game Development**.<br>- 🧠I’m currently working on developing/improving **AI workflows** for **Economic Research**
+- 👋 Hi, I’m Eric!<br>- 🏦 **Financial Relationship Specialist** with a background in CS and Econ.<br>- 🎮 Learning about **Front-End** and **Game Development**.<br>- 🧠 I’m currently working on developing/improving **AI workflows** for **Economic Research**
 
 # 📊 GitHub Stats:
 ![](https://streak-stats.demolab.com/?user=eluong1217&theme=dark&hide_border=false)
